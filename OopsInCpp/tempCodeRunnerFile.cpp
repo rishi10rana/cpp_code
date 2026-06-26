@@ -1,0 +1,1 @@
+ Hero *obj1 = new Hero(89);

@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+string removeDuplicates(string s) {
+    string result;
+
+    for(int i=0;i<s.length();i++){
+        if(!result.empty() && s[i]==result.back()){
+            result.pop_back();
+        }
+        else{
+            result.push_back(s[i]);
+        }
+    }
+    return result;
+}
+
+int main()
+{
+    string s = "azxxzy";
+
+    cout << removeDuplicates(s) << endl;
+    return 0;
+}
